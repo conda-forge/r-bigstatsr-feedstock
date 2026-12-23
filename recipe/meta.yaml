@@ -3,7 +3,7 @@
 
 package:
   name: r-bigstatsr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fe39a44ecfae661c0a706c902065546413292ab18748f4c7397c38294648295b
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
